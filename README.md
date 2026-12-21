@@ -1,5 +1,5 @@
 # ICT Lab Portfolio
-Welcome to my ICT Lab Portfolio Repository! <br>
+Welcome to my ICT Lab Portfolio Repository!<br>
 This repository contains all the lab tasks completed so far during the course.
 ## Student Information
 Student Name - Amna Noreen <br>
