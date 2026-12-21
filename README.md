@@ -8,15 +8,15 @@ Department   - Computer Engineering <br>
 Course       - AICT <br>
 Session      - 2026 <br>
 ## Repository Contents
-This repository is divided into three main sections:
-**Ms Word**
-Tasks related to document creation, editing and fromatting.
--Lab_Task_1
-**Ms Excel**
+This repository is divided into three main sections: <br>
+**Ms Word** <br>
+Tasks related to document creation, editing and fromatting. <br>
+-Lab_Task_1 <br>
+**Ms Excel** <br>
 Tasks involving spreadsheets, formulas, calculations, data organization and visualization. <br>
 -Lab_Task_2(i) <br>
--Lab_Task_2(ii)
-**Snap programming**
+-Lab_Task_2(ii) <br>
+**Snap programming** <br>
 Programming exercises completed using Snap. <br>
 -Lab_Task_3 <br>
 -Lab_Task_4(i) <br>
