@@ -29,3 +29,5 @@ Programming exercises completed using Snap. <br>
 Through these laboratory activities, I aim to improve my technical knowledge, problem-solving skills, creativity, and understanding of essential ICT tools.
 ## Conclusion
 This repository serves as a record of my ICT lab activities and academic progress.It demonstrates my practical learning and ability to organize and manage projects using Github. 
+## Future Goals
+I plan to explore widely used softwares and gain hands-on experience.
