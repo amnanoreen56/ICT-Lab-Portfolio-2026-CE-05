@@ -11,18 +11,18 @@ Session      - 2026 <br>
 This repository is divided into three main sections: <br>
 **Ms Word** <br>
 Tasks related to document creation, editing and fromatting. <br>
--Lab_Task_1 <br>
+- Lab_Task_1 <br>
 **Ms Excel** <br>
 Tasks involving spreadsheets, formulas, calculations, data organization and visualization. <br>
--Lab_Task_2(i) <br>
--Lab_Task_2(ii) <br>
+- Lab_Task_2(i) <br>
+- Lab_Task_2(ii) <br>
 **Snap programming** <br>
 Programming exercises completed using Snap. <br>
--Lab_Task_3 <br>
--Lab_Task_4(i) <br>
--Lab_Task_4(ii) <br>
--Lab_Task_5 <br>
--Lab_Task_6 
+- Lab_Task_3 <br>
+- Lab_Task_4(i) <br>
+- Lab_Task_4(ii) <br>
+- Lab_Task_5 <br>
+- Lab_Task_6 
 ## Learning Outcomes
 Through these laboratory activities, I aim to improve my technical knowledge, problem-solving skills, creativity, and understanding of essential ICT tools.
 ## Conclusion
